@@ -1,0 +1,21 @@
+subject,question,answer
+Python,What is Python?,"Python is a high-level, interpreted programming language known for readable syntax."
+Python,What is a list in Python?,"A list is an ordered, mutable collection written with square brackets."
+Python,What is a tuple?,"A tuple is an ordered, immutable collection written with parentheses."
+Python,What is a dictionary?,A dictionary stores key-value pairs and looks values up by key.
+Python,What is a function?,A function is a reusable block of code defined with def.
+Machine Learning,What is machine learning?,Machine learning lets computers learn patterns from data instead of following hand-written rules.
+Machine Learning,What is supervised learning?,Supervised learning trains a model on labelled examples.
+Machine Learning,What is unsupervised learning?,"Unsupervised learning finds structure, such as clusters, in unlabelled data."
+Machine Learning,What is overfitting?,Overfitting is when a model memorises training data and performs poorly on new data.
+Machine Learning,What is linear regression?,Linear regression predicts a number by fitting a straight-line relationship to the data.
+Deep Learning,What is deep learning?,Deep learning uses neural networks with many layers.
+Deep Learning,What is a neural network?,A neural network is layers of connected units with weights learned from data.
+Deep Learning,What is an activation function?,"An activation function adds non-linearity to a neuron's output, for example ReLU or sigmoid."
+Deep Learning,What is a CNN?,A convolutional neural network learns spatial features and is used mainly for images.
+Deep Learning,What is backpropagation?,Backpropagation computes how much each weight contributed to the error so it can be updated.
+Networks,What is a computer network?,A computer network is a set of connected devices that share data.
+Networks,What is an IP address?,An IP address is a number that identifies a device on a network.
+Networks,What is a router?,A router forwards packets between different networks.
+Networks,What is TCP?,TCP is a transport protocol that delivers data reliably and in order.
+Networks,What is CSMA?,"CSMA means a device listens to the channel before transmitting, to reduce collisions."

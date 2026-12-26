@@ -1,0 +1,29 @@
+STUDYSPACE — RUN IN VS CODE (WINDOWS)
+
+1. Extract this ZIP file.
+2. Open the extracted 'study-assistant' folder in VS Code.
+3. Open Terminal > New Terminal.
+4. Create a virtual environment:
+       py -m venv .venv
+5. Activate it in PowerShell:
+       .\.venv\Scripts\Activate.ps1
+   If PowerShell blocks activation, run:
+       Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   Then activate again.
+6. Install packages:
+       python -m pip install -r requirements.txt
+7. Start the frontend and app:
+       python -m streamlit run app.py
+8. Open the URL shown in the terminal (usually http://localhost:8501).
+
+FRONTEND PAGES
+- Dashboard: overview and quick navigation
+- AI Study Chat: ask questions from study_data.csv
+- Practice Quiz: subject-based multiple-choice questions
+- My Progress: quiz score and accuracy
+- Study Library: browse and search the dataset
+
+IMPORTANT
+- Keep study_data.csv in the same folder as app.py.
+- The frontend is built into app.py using Streamlit; no separate frontend folder is required.
+- Stop the app with Ctrl+C in the terminal.
